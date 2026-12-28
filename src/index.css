@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #13151c;
+    color: #edf0f5;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #13151c;
+    color: #edf0f5;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+.pixelated {
+  image-rendering: -moz-crisp-edges;
+  image-rendering: -webkit-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.checker-bg {
+  background-color: #262934;
+  background-image:
+    linear-gradient(45deg, #1d2029 25%, transparent 25%),
+    linear-gradient(-45deg, #1d2029 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #1d2029 75%),
+    linear-gradient(-45deg, transparent 75%, #1d2029 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+
+.headline-balance {
+  text-wrap: balance;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Kuro — Black Cat Bartender Sprite",
+  "description": "Interactive pixel-art black cat bartender character engine with live animations, 12-pose sprite sheet, and PNG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
